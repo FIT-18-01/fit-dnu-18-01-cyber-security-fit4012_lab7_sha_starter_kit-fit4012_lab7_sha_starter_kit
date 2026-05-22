@@ -1,0 +1,7 @@
+Q2 - Kiem tra tinh toan ven file
+Hash ban dau:
+383787291e926f0e6925e808ca58b995bc660ff338151591df4ed59a3c1e9c69
+Kiem tra sau khi file bi sua:
+[FAIL] File was changed or expected hash is incorrect
+expected: 0de77ca6b0acc905412bfcde0f16f42bffb943e6f94baf0aba2ced1bf82c579a
+actual  : 383787291e926f0e6925e808ca58b995bc660ff338151591df4ed59a3c1e9c69
