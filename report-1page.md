@@ -2,33 +2,33 @@
 
 ## 1. Mục tiêu / Objective
 
-Mô tả ngắn gọn mục tiêu của bài thực hành: phân tích thuật toán SHA-256, chạy chương trình băm chuỗi, kiểm tra toàn vẹn file, băm mật khẩu và cải tiến bằng salt.
+- Tìm hiểu nguyên lý hoạt động của SHA-256.
+- Thực hành băm chuỗi và file.
+- Kiểm tra tính toàn vẹn dữ liệu.
+- Mô phỏng lưu mật khẩu bằng hash và salt.
 
 ## 2. Cách làm / Approach
 
-Tóm tắt cách nhóm/cá nhân đã thực hiện:
-
-- Biên dịch và chạy `sha_procedure.cpp`.
-- Kiểm thử SHA-256 bằng known answer test vector.
-- Viết/chạy chương trình kiểm tra toàn vẹn file.
-- Viết/chạy chương trình băm mật khẩu.
-- Bổ sung salt để tránh việc hai người có cùng mật khẩu tạo ra cùng hash.
+- Biên dịch chương trình bằng make.
+- Chạy self-test SHA-256.
+- Băm chuỗi và file bằng sha256.
+- Kiểm tra file bằng file_integrity.
+- Băm mật khẩu bằng password_hash.
+- Băm mật khẩu có salt bằng salted_password_hash.
 
 ## 3. Kết quả / Result
 
-Điền minh chứng chính:
+- SHA-256 của "abc":
+ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
 
-- Hash của chuỗi `abc`:
-- Hash của file mẫu trước khi sửa:
-- Kết quả kiểm tra file sau khi sửa nội dung:
-- Kết quả đăng nhập với mật khẩu đúng:
-- Kết quả đăng nhập với mật khẩu sai:
-- Hai bản ghi `salt:hash` của cùng một mật khẩu có giống nhau không?
+- File sample.txt sau khi bị sửa đã bị phát hiện thay đổi.
+
+- Password đúng đăng nhập thành công.
+
+- Password sai đăng nhập thất bại.
+
+- Hai salted hash khác nhau dù cùng mật khẩu.
 
 ## 4. Kết luận / Conclusion
 
-Nêu ngắn gọn điều rút ra:
-
-- SHA-256 giúp phát hiện thay đổi dữ liệu như thế nào?
-- Vì sao cần salt khi lưu hash mật khẩu?
-- Vì sao SHA-256 demo trong lab chưa nên dùng trực tiếp cho hệ thống xác thực thật?
+SHA-256 giúp kiểm tra tính toàn vẹn dữ liệu hiệu quả. Chỉ cần thay đổi nhỏ trong dữ liệu thì hash sẽ thay đổi hoàn toàn. Salt giúp tăng độ an toàn khi lưu mật khẩu và giảm nguy cơ bị tấn công bằng rainbow table.

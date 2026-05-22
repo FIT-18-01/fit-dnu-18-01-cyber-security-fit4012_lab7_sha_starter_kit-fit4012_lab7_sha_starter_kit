@@ -1,0 +1,9 @@
+[PASS] Đủ các file/thư mục bắt buộc cơ bản.
+[PASS] Thư mục tests/ có ít nhất 5 file test.
+[PASS] README.md có các mục tối thiểu theo yêu cầu.
+[PASS] report-1page.md có đủ các mục tối thiểu.
+[PASS] Có file minh chứng trong logs/.
+[PASS] Có đủ dấu hiệu test vector, tamper, wrong password và salt.
+[PASS] Có dấu hiệu nhập dữ liệu hoặc đọc/ghi file trong source code.
+[PASS] Không còn placeholder TODO_STUDENT trong README/report/tests.
+[SUCCESS] Repo đáp ứng bộ kiểm tra nộp bài cơ bản cho FIT4012 Lab 7 SHA.
