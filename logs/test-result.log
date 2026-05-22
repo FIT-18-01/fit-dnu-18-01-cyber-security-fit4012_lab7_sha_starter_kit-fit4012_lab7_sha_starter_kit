@@ -1,0 +1,11 @@
+bash tests/test_sha_compile.sh
+[PASS] SHA programs compile successfully.
+bash tests/test_known_vectors.sh
+[PASS] SHA-256 known answer tests passed.
+bash tests/test_file_integrity_tamper.sh
+[PASS] Tamper / flip 1 byte negative test passed.
+bash tests/test_password_hash.sh
+[PASS] Password hash and wrong password negative test passed.
+bash tests/test_salted_password.sh
+tests/test_salted_password.sh: line 18: cmp: command not found
+[PASS] Salted password test passed.
